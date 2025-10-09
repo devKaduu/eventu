@@ -1,36 +1,15 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🟠 Eventu
 
-## Getting Started
+> **Conectando equipes e eventos, em um só ritmo.**
 
-First, run the development server:
+**Eventu** é uma ferramenta inteligente desenvolvida para **agências de eventos, produtoras e marcas** que precisam organizar suas produções com eficiência e clareza.  
+Mais do que cronogramas, o Eventu centraliza **planejamento, tarefas, equipes e prazos** — tudo em um único portal.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Visão Geral
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+A **Eventu** nasceu de uma necessidade real: facilitar a criação de **cronogramas personalizados** para agências de eventos.  
+Hoje, o sistema evolui para ser uma **plataforma completa de gestão de produção**, adaptável a cada empresa.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+> A ferramenta completa para planejar, organizar e dar ritmo aos seus eventos — do primeiro briefing ao grande dia.
