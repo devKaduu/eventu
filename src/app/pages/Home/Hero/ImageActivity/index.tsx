@@ -3,6 +3,8 @@
 import { DecorativePattern } from "@/app/components/DecorativePattern";
 import { FeatureCard } from "@/app/components/FeatureCard";
 import Image from "next/image";
+
+import Hero01 from "@/app/assets/hero/hero-01.png";
 import { useEffect, useState } from "react";
 
 const CARDS_COUNT = 3;
@@ -51,7 +53,7 @@ export function ImageActivity() {
                 >
                   <Image
                     fill
-                    src="/planner.png"
+                    src={Hero01}
                     alt="Schedules Dashboard - Customer Subscription Management"
                     className="w-full h-full object-cover"
                   />
